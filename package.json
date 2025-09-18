@@ -1,0 +1,10 @@
+{
+    "name": "soonpackage",
+    "displayName": "SOON Unity Custom Package",
+    "version": "0.0.1",
+    "unity": "6000.0.58f1",
+    "description": "Unity Custom Package for me",
+    "keywords": [
+    ],
+    "category": "Unity"
+}
